@@ -4,7 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Máté Szűcs — PhD student in plasma physics at the Max Planck Institute for Plasma Physics, simulating edge instabilities and power exhaust in tokamaks with JOREK.">
+    <meta name="color-scheme" content="light dark">
     <title>Máté Szűcs</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -12,83 +16,130 @@
     <header>
         <h1>Máté Szűcs</h1>
         <sub>(pronounce: "Maa-tay Sui-tch")</sub>
-        <p>PhD student in plasma physics.</p>
+        <p>PhD student in plasma physics at the <a href="https://www.ipp.mpg.de/">Max Planck Institute for Plasma
+                Physics</a> in Garching, simulating edge instabilities and power exhaust in tokamaks with the
+            <a href="https://www.jorek.eu/">JOREK</a> code.</p>
     </header>
 
     <!-- Education Section -->
     <section class="education">
         <h2>Education</h2>
-        <ul>
-            <li>Bachelor's in Physics, Eötvös Loránd University, Budapest, Hungary</li>
-            <li>Master's in Applied and Engineering Physics, Technical University of Munich, Munich, Germany</li>
-            <li>PhD in Plasma Physics, Max Planck Institute for Plasma Physics, Garching, Germany - ongoing</li>
+        <ul class="timeline">
+            <li>PhD in Plasma Physics, Max Planck Institute for Plasma Physics, Garching, Germany
+                <span class="years">2024 – present</span></li>
+            <li>Master's in Applied and Engineering Physics, Technical University of Munich, Munich, Germany
+                <span class="years">2022 – 2024</span></li>
+            <li>Bachelor's in Physics, Eötvös Loránd University, Budapest, Hungary
+                <span class="years">2019 – 2022</span></li>
         </ul>
-    </section>
-
-    <!-- Industry Experience Section -->
-    <section class="industry-experience">
-        <h2>Industry Experience</h2>
-            <div class="entry">
-                <div class="entry-text">
-                    <h3>Machine Learning Engineer Working Student at <a href="https://angsa-robotics.com/en-de/">Angsa Robotics</a>, Munich, Germany</h3>
-                    <ul>
-                    <li>Responsible for the trash detection of the autonomous trash picking robot.</li>
-                    <li>Developed and led the object detection from data preprocessing to model training and deployment.</li>
-                    </ul>
-                </div>
-                <img class="entry-img" src="img/angsa.jpg" data-caption="Angsa Robotics autonomous cleaning robot." alt="Angsa Robotics cleaning robot">
-            </div>
     </section>
 
     <!-- Research Experience Section -->
     <section class="research-experience">
         <h2>Research Experience</h2>
-            <div class="entry">
-                <div class="entry-text">
-                    <h3>PhD Student at Max Planck Institute for Plasma Physics, Garching, Germany <span class="ongoing">ongoing</span></h3>
-                    <ul>
-                    <li>Simulating edge MHD instabilities and power exhaust in tokamaks using the <a href="https://www.jorek.eu/">JOREK</a> code.</li>
-                    <li>Cofunded by ITER Organization.</li>
-                    </ul>
-                </div>
-                <img class="entry-img" src="img/phd.png" data-caption="Radiated power in simulation of the X-point radiator (XPR) regime in the ASDEX-Upgrade tokamak." alt="JOREK simulation">
+        <div class="entry">
+            <div class="entry-text">
+                <h3>PhD Student at Max Planck Institute for Plasma Physics, Garching, Germany
+                    <span class="years">2025 – present</span></h3>
+                <ul>
+                    <li>Simulating edge MHD instabilities and power exhaust in tokamaks using the <a
+                            href="https://www.jorek.eu/">JOREK</a> code.</li>
+                    <li>Co-funded by the ITER Organization.</li>
+                </ul>
             </div>
-            <div class="entry">
-                <div class="entry-text">
-                    <h3>Master Thesis at Max Planck Institute for Plasma Physics, Garching, Germany</h3>
-                    <ul>
-                    <li>Nonlinear magnetohydrodynamic simulations using the <a href="https://www.jorek.eu/">JOREK</a> code.</li>
+            <img class="entry-img" src="img/phd.png" loading="lazy"
+                data-caption="Radiated power in a simulation of the X-point radiator regime in the ASDEX Upgrade tokamak."
+                alt="JOREK simulation of the X-point radiator">
+        </div>
+        <div class="entry">
+            <div class="entry-text">
+                <h3>Master Thesis at Max Planck Institute for Plasma Physics, Garching, Germany
+                    <span class="years">2023 – 2024</span></h3>
+                <ul>
+                    <li>Nonlinear magnetohydrodynamic simulations using the <a href="https://www.jorek.eu/">JOREK</a>
+                        code.</li>
                     <li>Study of detachment and burn-through in small-ELM regimes in tokamaks.</li>
-                    </ul>
-                </div>
-                <img class="entry-img" src="img/thesis.jpg" data-caption="Simulation of a small-ELM regime." alt="Master thesis simulation result">
+                </ul>
             </div>
-            <div class="entry">
-                <div class="entry-text">
-                    <h3>Research Intern at Centre for Energy Research, Fusion Plasma Physics Group, Budapest, Hungary</h3>
-                    <ul>
-                    <li>Machine learning applications for the visible video diagnostics at the <a href="https://www.ipp.mpg.de/w7x">Wendelstein 7-X stellarator</a>.</li>
-                    <li>Studied highly radiative scenarios at the same fusion device; detachment, "small/breathing" plasmas.</li>
-                    </ul>
-                </div>
-                <img class="entry-img" src="img/w7x.png" data-caption=" UFOs seen in the Wendelstein 7-X visible video diagnostic, used for machine learning applications." alt="Wendelstein 7-X video diagnostic frame">
+            <img class="entry-img" src="img/thesis.jpg" loading="lazy"
+                data-caption="Simulation of a small-ELM regime." alt="Master thesis simulation result">
+        </div>
+        <div class="entry">
+            <div class="entry-text">
+                <h3>Research Intern at Centre for Energy Research, Fusion Plasma Physics Group, Budapest, Hungary
+                    <span class="years">2020 – 2022</span></h3>
+                <ul>
+                    <li>Machine learning applications for the visible video diagnostics at the <a
+                            href="https://www.ipp.mpg.de/w7x">Wendelstein 7-X stellarator</a>.</li>
+                    <li>Studied highly radiative scenarios at the same fusion device; detachment, "small/breathing"
+                        plasmas.</li>
+                </ul>
             </div>
+            <img class="entry-img" src="img/w7x.jpg" loading="lazy"
+                data-caption="UFOs seen in the Wendelstein 7-X visible video diagnostic, used for machine learning applications."
+                alt="Wendelstein 7-X video diagnostic frame">
+        </div>
+    </section>
+
+    <!-- Industry Experience Section -->
+    <section class="industry-experience">
+        <h2>Industry Experience</h2>
+        <div class="entry">
+            <div class="entry-text">
+                <h3>Machine Learning Engineer Working Student at <a href="https://angsa-robotics.com/en-de/">Angsa
+                        Robotics</a>, Munich, Germany <span class="years">2023 – 2024</span></h3>
+                <ul>
+                    <li>Responsible for the trash detection of the autonomous trash picking robot.</li>
+                    <li>Developed and led the object detection from data preprocessing to model training and
+                        deployment.</li>
+                </ul>
+            </div>
+            <img class="entry-img" src="img/angsa.jpg" loading="lazy"
+                data-caption="Angsa Robotics autonomous cleaning robot." alt="Angsa Robotics cleaning robot">
+        </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="publications">
+        <h2>Selected Publications</h2>
+        <ul class="pubs">
+            <li><a href="https://doi.org/10.1063/5.0326876"
+                    rel="noopener">JOREK simulations of the X-point radiator formation and its movement in ASDEX
+                    Upgrade</a><br>
+                Y. C. Liang, A. Cathey, M. Hoelzl, S. Q. Korving, <strong>M. Szűcs</strong>, O. Pan, D. Maris et al.
+                <span class="venue">Physics of Plasmas, 2026</span></li>
+            <li><a href="https://doi.org/10.1088/1741-4326/ae6790" rel="noopener">Advances in 3D transient plasma
+                    dynamics and control through MHD and hybrid fluid-kinetic simulations with JOREK</a><br>
+                M. Hoelzl, N. Schwarz, G. T. A. Huijsmans, F. J. Artola, D. Hu, G. Su, E. Nardon et al. (incl.
+                <strong>M. Szűcs</strong>)
+                <span class="venue">Nuclear Fusion, 2026</span></li>
+            <li><a href="https://doi.org/10.3390/jne3040031" rel="noopener">A deep learning-based method to detect
+                    hot-spots in the visible video diagnostics of Wendelstein 7-X</a><br>
+                <strong>M. Szűcs</strong>, T. Szepesi, C. Biedermann, G. Cseh, M. Jakubowski, G. Kocsis et al.
+                <span class="venue">Journal of Nuclear Engineering, 2022</span></li>
+            <li><a href="https://doi.org/10.3390/app12010269" rel="noopener">Detecting plasma detachment in the
+                    Wendelstein 7-X stellarator using machine learning</a><br>
+                <strong>M. Szűcs</strong>, T. Szepesi, C. Biedermann, G. Cseh, M. Jakubowski, G. Kocsis et al.
+                <span class="venue">Applied Sciences, 2021</span></li>
+        </ul>
+        <p class="more">Full list on <a href="https://scholar.google.com/citations?user=qICeiqYAAAAJ&hl">Google
+                Scholar</a>.</p>
     </section>
 
     <!-- Links -->
     <section class="links">
         <h2>Links</h2>
         <ul>
-            <li><a href="https://scholar.google.com/citations?user=qICeiqYAAAAJ&hl">Google Scholar</a>
-            </li>
-            <li><a href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-sz%C5%B1cs-b297241b3/">LinkedIn</a>
-            </li>
-            <li><a href="https://github.com/szmate00/">Github</a>
-            </li>
-            <li>Email: szcsm2000[at]gmail.com
-            </li>
+            <li><a href="https://scholar.google.com/citations?user=qICeiqYAAAAJ&hl">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/m%C3%A1t%C3%A9-sz%C5%B1cs-b297241b3/">LinkedIn</a></li>
+            <li><a href="https://github.com/szmate00/">GitHub</a></li>
+            <li>Email: <a id="email" href="#">mate.szuecs [at] ipp.mpg.de</a></li>
         </ul>
     </section>
+
+    <footer>
+        Last updated December 2026.
+    </footer>
 
     <!-- Lightbox -->
     <div id="lightbox" hidden>
@@ -100,6 +151,12 @@
 
     <script>
         (function () {
+            // Assemble the email link in JS so it stays clickable but is not in the HTML source verbatim.
+            var e = document.getElementById('email');
+            var addr = ['mate.szuecs', 'ipp.mpg.de'].join('@');
+            e.href = 'mailto:' + addr;
+            e.textContent = addr;
+
             var box = document.getElementById('lightbox');
             var img = document.getElementById('lightbox-img');
             var cap = document.getElementById('lightbox-caption');
