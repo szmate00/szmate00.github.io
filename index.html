@@ -12,8 +12,7 @@
     <header>
         <h1>Máté Szűcs</h1>
         <sub>(pronounce: "Maa-tay Sui-tch")</sub>
-        <p>PhD student in plasma physics, developer. Interested in hard tech, main focuses currently are nuclear fusion
-            and applied AI.</p>
+        <p>PhD student in plasma physics.</p>
     </header>
 
     <!-- Education Section -->
@@ -22,50 +21,58 @@
         <ul>
             <li>Bachelor's in Physics, Eötvös Loránd University, Budapest, Hungary</li>
             <li>Master's in Applied and Engineering Physics, Technical University of Munich, Munich, Germany</li>
-            <li>PhD in Physics, Max Planck Institute for Plasma Physics, Garching, Germany - ongoing</li>
+            <li>PhD in Plasma Physics, Max Planck Institute for Plasma Physics, Garching, Germany - ongoing</li>
         </ul>
     </section>
 
     <!-- Industry Experience Section -->
     <section class="industry-experience">
         <h2>Industry Experience</h2>
-        <ul>
-            <li>Machine Learning Engineer Working Student at <a href="https://angsa-robotics.com/en-de/">Angsa
-                    Robotics</a>, Munich, Germany</li>
-            <ul>
-                <li>Responsible for the trash detection of the autonomous trash picking robot.</li>
-                <li>Developed and led the object detection from data preprocessing to model training and
-                    deployment.</li>
-            </ul>
-        </ul>
+            <div class="entry">
+                <div class="entry-text">
+                    <h3>Machine Learning Engineer Working Student at <a href="https://angsa-robotics.com/en-de/">Angsa Robotics</a>, Munich, Germany</h3>
+                    <ul>
+                    <li>Responsible for the trash detection of the autonomous trash picking robot.</li>
+                    <li>Developed and led the object detection from data preprocessing to model training and deployment.</li>
+                    </ul>
+                </div>
+                <img class="entry-img" src="img/angsa.jpg" data-caption="Angsa Robotics autonomous cleaning robot." alt="Angsa Robotics cleaning robot">
+            </div>
     </section>
 
     <!-- Research Experience Section -->
     <section class="research-experience">
         <h2>Research Experience</h2>
-        <ul>
-            <li>PhD Student at Max Planck Institute for Plasma Physics, Garching, Germany - ongoing</li>
-            <ul>
-                <li>Nonlinear magnetohydrodynamic simulations using the <a href="https://www.jorek.eu/">JOREK</a> code.
-                </li>
-                <li>Study of detachment and small-ELM regimes in tokamaks.</li>
-            </ul>
-            <li>Master Thesis at Max Planck Institute for Plasma Physics, Garching, Germany</li>
-            <ul>
-                <li>Nonlinear magnetohydrodynamic simulations using the <a href="https://www.jorek.eu/">JOREK</a> code.
-                </li>
-                <li>Study of detachment and burn-through in small-ELM regimes in tokamaks.</li>
-            </ul>
-            <li>Research Intern at Centre for Energy Research, Fusion Plasma Physics Group, Budapest, Hungary
-            </li>
-            <ul>
-                <li>Machine learning applications for the visible video diagnostics at the <a
-                        href="https://www.ipp.mpg.de/w7x">Wendelstein 7-X stellarator</a>.
-                </li>
-                <li>Studied highly radiative scenarios at the same fusion device; detachment, "small/breathing"
-                    plasmas.</li>
-            </ul>
-        </ul>
+            <div class="entry">
+                <div class="entry-text">
+                    <h3>PhD Student at Max Planck Institute for Plasma Physics, Garching, Germany <span class="ongoing">ongoing</span></h3>
+                    <ul>
+                    <li>Simulating edge MHD instabilities and power exhaust in tokamaks using the <a href="https://www.jorek.eu/">JOREK</a> code.</li>
+                    <li>Cofunded by ITER Organization.</li>
+                    </ul>
+                </div>
+                <img class="entry-img" src="img/phd.png" data-caption="Radiated power in simulation of the X-point radiator (XPR) regime in the ASDEX-Upgrade tokamak." alt="JOREK simulation">
+            </div>
+            <div class="entry">
+                <div class="entry-text">
+                    <h3>Master Thesis at Max Planck Institute for Plasma Physics, Garching, Germany</h3>
+                    <ul>
+                    <li>Nonlinear magnetohydrodynamic simulations using the <a href="https://www.jorek.eu/">JOREK</a> code.</li>
+                    <li>Study of detachment and burn-through in small-ELM regimes in tokamaks.</li>
+                    </ul>
+                </div>
+                <img class="entry-img" src="img/thesis.jpg" data-caption="Simulation of a small-ELM regime." alt="Master thesis simulation result">
+            </div>
+            <div class="entry">
+                <div class="entry-text">
+                    <h3>Research Intern at Centre for Energy Research, Fusion Plasma Physics Group, Budapest, Hungary</h3>
+                    <ul>
+                    <li>Machine learning applications for the visible video diagnostics at the <a href="https://www.ipp.mpg.de/w7x">Wendelstein 7-X stellarator</a>.</li>
+                    <li>Studied highly radiative scenarios at the same fusion device; detachment, "small/breathing" plasmas.</li>
+                    </ul>
+                </div>
+                <img class="entry-img" src="img/w7x.png" data-caption=" UFOs seen in the Wendelstein 7-X visible video diagnostic, used for machine learning applications." alt="Wendelstein 7-X video diagnostic frame">
+            </div>
     </section>
 
     <!-- Links -->
@@ -82,6 +89,47 @@
             </li>
         </ul>
     </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" hidden>
+        <figure>
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+    </div>
+
+    <script>
+        (function () {
+            var box = document.getElementById('lightbox');
+            var img = document.getElementById('lightbox-img');
+            var cap = document.getElementById('lightbox-caption');
+
+            function open(src, alt, text) {
+                img.src = src;
+                img.alt = alt;
+                cap.textContent = text;
+                box.hidden = false;
+                document.body.classList.add('no-scroll');
+            }
+
+            function close() {
+                box.hidden = true;
+                img.src = '';
+                document.body.classList.remove('no-scroll');
+            }
+
+            document.querySelectorAll('.entry-img').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    open(el.src, el.alt, el.dataset.caption || el.alt);
+                });
+            });
+
+            box.addEventListener('click', close);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !box.hidden) close();
+            });
+        })();
+    </script>
 </body>
 
 </html>
